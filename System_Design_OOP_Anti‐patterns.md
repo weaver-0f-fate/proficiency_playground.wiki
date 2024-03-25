@@ -6,9 +6,9 @@
 
 Note: Although considered an anti-pattern in the context of Object-Oriented Programming (as it separates the behavior and state of objects), it is nevertheless used in most real-world applications because such code is much easier to maintain.
 
-**Call Super **- Exactly opposite of GoF Template Method. 
+**Call Super ** - Exactly opposite of GoF Template Method. 
 
-**Empty subclass failure **- is a violation of the Liskov Substitution Principle (LSP) of SOLID. It occurs when subclasses are created that cannot be used interchangeably with the base class in the context where the base class is expected.
+**Empty subclass failure ** - is a violation of the Liskov Substitution Principle (LSP) of SOLID. It occurs when subclasses are created that cannot be used interchangeably with the base class in the context where the base class is expected.
 
 **God-object** - is a software design anti-pattern where an object accumulates an excessive amount of code, responsibilities, functionality, and state.
 
