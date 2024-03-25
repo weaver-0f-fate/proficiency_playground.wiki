@@ -1,3 +1,7 @@
+# Anti-patterns
+
+The most frequently introduced bad solutions to problems are studied to avoid them in the future. Antipatterns are commonly encountered bad solutions.
+
 # OOP Anti-patterns
 
 **Base-Bin** - a parent class with a set of methods called by its subclasses and holds no value outside the context of these subclasses. Alternative: use Template Method or Delegate.
