@@ -74,7 +74,16 @@ Separate instance of the Controller class is created for each request.
 **Solution:** Access to any class should go through an interface. At compile time, class A depends only on interface B (associating class A with interface B). At runtime, we can inject any implementation of interface B and use it in class A.
 
 **Notes:**
-- An interface belongs to the classes that invoke it, not to those that implement it.
+- _An interface belongs to the classes that invoke it, not to those that implement it_.
 - One of the most important GRASP patterns.
 - The foundation of many modern frameworks/solutions.
 - Alternative names: Inversion of Control, Dependency Injection.
+
+# Protected Variations
+
+**Problem:** We must ensure the ability to change the system in a way that keeps it stable and operational.
+
+**Solution:** Adherence to the fundamental GRASP pattern - Protected Variations.
+
+**Notes:**
+* The primary goal of patterns is to enable rapid and consequence-free system changes.
