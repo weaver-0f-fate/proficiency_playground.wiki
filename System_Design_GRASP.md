@@ -50,6 +50,7 @@ Separate instance of the Controller class is created for each request.
 **Notes:**
 * Very similar to SRP.
 * If several properties of an object can have the same prefix/suffix, it is likely worth extracting them into a separate object.
+* Maximize the functionality provided by a single class or object, making the system more understandable and maintainable
 
 # Polymorphism
 
