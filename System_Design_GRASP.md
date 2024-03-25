@@ -10,6 +10,9 @@
 * OrderItem should ask item for a price value, then calculate it's own sum.
 * Order should ask OrderItem for it's sum and then calculate total sum of order.
 
+**Notes:**
+* Ensure that data is kept close to the objects that use it, and that the data is updated and managed in a consistent and controlled way
+
 # Creator
 ![Creator drawio](https://github.com/weaver-0f-fate/proficiency_playground/assets/45522355/0978e925-5329-48e3-b3e0-c1548f00f80b)
 
