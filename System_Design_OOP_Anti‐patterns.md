@@ -1,10 +1,6 @@
-# Base-Bin
+Base-Bin - a parent class with a set of methods called by its subclasses and holds no value outside the context of these subclasses. Alternative: use Template Method or Delegate.
 
-A parent class with a set of methods called by its subclasses and holds no value outside the context of these subclasses. Alternative: use Template Method or Delegate.
-
-# Simple domain model
-
-Partition state and behavior of objects into domain and service layers. As a result, procedural code is obtained.
+Simple domain model - Partition state and behavior of objects into domain and service layers. As a result, procedural code is obtained.
 
 Note: Although considered an anti-pattern in the context of Object-Oriented Programming (as it separates the behavior and state of objects), it is nevertheless used in most real-world applications because such code is much easier to maintain.
 
