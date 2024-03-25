@@ -1,5 +1,5 @@
 # Information Expert
-![Information_Expert_Diagram drawio](https://github.com/weaver-0f-fate/proficiency_playground/assets/45522355/a8894002-7f9a-4791-8623-ca3bb826fea4)
+![Information_Expert_Diagram drawio](https://github.com/weaver-0f-fate/proficiency_playground/assets/45522355/ba8b5bdf-3da5-4008-982f-da521caf9f0d)
 
 **Problem:** The system should accumulate, calculate, and process the necessary information. Where should this happen?
 
@@ -11,7 +11,7 @@
 * Order should ask OrderItem for it's sum and then calculate total sum of order.
 
 # Creator
-![Creator drawio](https://github.com/weaver-0f-fate/proficiency_playground/assets/45522355/bf9fd6df-ccb2-47e2-b12c-648263ca06a6)
+![Creator drawio](https://github.com/weaver-0f-fate/proficiency_playground/assets/45522355/0978e925-5329-48e3-b3e0-c1548f00f80b)
 
 **Problem:** Who should create objects in the system?
 
