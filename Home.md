@@ -1,1 +1,0 @@
-Purpose - developing hard skills in a structured way.
